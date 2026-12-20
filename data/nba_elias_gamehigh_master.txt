@@ -4,8 +4,8 @@
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;atl&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e2879d
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697913&#46;49e2879d</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785451&#46;13a6256
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785451&#46;13a6256</P>
 </BODY>
 </HTML>
 
@@ -16,8 +16,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e2879d
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;bos&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697913&#46;687112be
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697913&#46;687112be</P>
+Reference&#32;&#35;18&#46;9b94d817&#46;1797785451&#46;2284237e
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9b94d817&#46;1797785451&#46;2284237e</P>
 </BODY>
 </HTML>
 
@@ -28,8 +28,8 @@ Reference&#32;&#35;18&#46;d0df3517&#46;1797697913&#46;687112be
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;bkn&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e289b9
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697913&#46;49e289b9</P>
+Reference&#32;&#35;18&#46;8894d817&#46;1797785451&#46;1e560b25
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8894d817&#46;1797785451&#46;1e560b25</P>
 </BODY>
 </HTML>
 
@@ -40,8 +40,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e289b9
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;cha&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;cfdf3517&#46;1797697913&#46;14487465
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;cfdf3517&#46;1797697913&#46;14487465</P>
+Reference&#32;&#35;18&#46;8894d817&#46;1797785451&#46;1e560bd8
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8894d817&#46;1797785451&#46;1e560bd8</P>
 </BODY>
 </HTML>
 
@@ -52,8 +52,8 @@ Reference&#32;&#35;18&#46;cfdf3517&#46;1797697913&#46;14487465
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;chi&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e28bff
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697913&#46;49e28bff</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785451&#46;13a6398
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785451&#46;13a6398</P>
 </BODY>
 </HTML>
 
@@ -64,8 +64,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e28bff
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;cle&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e28d64
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697913&#46;49e28d64</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785451&#46;13a63d6
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785451&#46;13a63d6</P>
 </BODY>
 </HTML>
 
@@ -76,8 +76,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e28d64
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;dal&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697913&#46;68711577
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697913&#46;68711577</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785451&#46;13a6416
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785451&#46;13a6416</P>
 </BODY>
 </HTML>
 
@@ -88,8 +88,8 @@ Reference&#32;&#35;18&#46;d0df3517&#46;1797697913&#46;68711577
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;den&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e28fad
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697913&#46;49e28fad</P>
+Reference&#32;&#35;18&#46;8994d817&#46;1797785451&#46;21a78980
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8994d817&#46;1797785451&#46;21a78980</P>
 </BODY>
 </HTML>
 
@@ -100,8 +100,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e28fad
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;det&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e290dd
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697913&#46;49e290dd</P>
+Reference&#32;&#35;18&#46;9b94d817&#46;1797785451&#46;22842599
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9b94d817&#46;1797785451&#46;22842599</P>
 </BODY>
 </HTML>
 
@@ -112,8 +112,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e290dd
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;gs&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e2920e
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697913&#46;49e2920e</P>
+Reference&#32;&#35;18&#46;8f94d817&#46;1797785451&#46;1ca83d99
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8f94d817&#46;1797785451&#46;1ca83d99</P>
 </BODY>
 </HTML>
 
@@ -124,8 +124,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697913&#46;49e2920e
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;hou&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487805
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;cfdf3517&#46;1797697914&#46;14487805</P>
+Reference&#32;&#35;18&#46;8f94d817&#46;1797785451&#46;1ca83ddd
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8f94d817&#46;1797785451&#46;1ca83ddd</P>
 </BODY>
 </HTML>
 
@@ -136,8 +136,8 @@ Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487805
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;ind&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e2949f
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697914&#46;49e2949f</P>
+Reference&#32;&#35;18&#46;8994d817&#46;1797785451&#46;21a78a98
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8994d817&#46;1797785451&#46;21a78a98</P>
 </BODY>
 </HTML>
 
@@ -148,8 +148,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e2949f
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;lac&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;68711951
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697914&#46;68711951</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785451&#46;13a6565
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785451&#46;13a6565</P>
 </BODY>
 </HTML>
 
@@ -160,8 +160,8 @@ Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;68711951
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;lal&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;687119c9
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697914&#46;687119c9</P>
+Reference&#32;&#35;18&#46;8894d817&#46;1797785451&#46;1e560ffe
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8894d817&#46;1797785451&#46;1e560ffe</P>
 </BODY>
 </HTML>
 
@@ -172,8 +172,8 @@ Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;687119c9
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;mem&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;144879e4
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;cfdf3517&#46;1797697914&#46;144879e4</P>
+Reference&#32;&#35;18&#46;9b94d817&#46;1797785451&#46;228427a3
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9b94d817&#46;1797785451&#46;228427a3</P>
 </BODY>
 </HTML>
 
@@ -184,8 +184,8 @@ Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;144879e4
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;mia&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487a5d
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;cfdf3517&#46;1797697914&#46;14487a5d</P>
+Reference&#32;&#35;18&#46;9b94d817&#46;1797785451&#46;228427e8
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9b94d817&#46;1797785451&#46;228427e8</P>
 </BODY>
 </HTML>
 
@@ -196,8 +196,8 @@ Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487a5d
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;mil&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e299c5
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697914&#46;49e299c5</P>
+Reference&#32;&#35;18&#46;9b94d817&#46;1797785451&#46;22842829
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9b94d817&#46;1797785451&#46;22842829</P>
 </BODY>
 </HTML>
 
@@ -208,8 +208,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e299c5
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;min&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e29aee
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697914&#46;49e29aee</P>
+Reference&#32;&#35;18&#46;9b94d817&#46;1797785451&#46;22842862
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9b94d817&#46;1797785451&#46;22842862</P>
 </BODY>
 </HTML>
 
@@ -220,8 +220,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e29aee
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;no&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487bed
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;cfdf3517&#46;1797697914&#46;14487bed</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785451&#46;13a67a4
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785451&#46;13a67a4</P>
 </BODY>
 </HTML>
 
@@ -232,8 +232,8 @@ Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487bed
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;ny&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;68711cd8
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697914&#46;68711cd8</P>
+Reference&#32;&#35;18&#46;9b94d817&#46;1797785452&#46;228428fb
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9b94d817&#46;1797785452&#46;228428fb</P>
 </BODY>
 </HTML>
 
@@ -244,8 +244,8 @@ Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;68711cd8
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;okc&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e29ef6
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697914&#46;49e29ef6</P>
+Reference&#32;&#35;18&#46;9a94d817&#46;1797785452&#46;22832995
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9a94d817&#46;1797785452&#46;22832995</P>
 </BODY>
 </HTML>
 
@@ -256,8 +256,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e29ef6
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;orl&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;68711dd6
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697914&#46;68711dd6</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785452&#46;13a6859
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785452&#46;13a6859</P>
 </BODY>
 </HTML>
 
@@ -268,8 +268,8 @@ Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;68711dd6
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;phi&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e2a150
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697914&#46;49e2a150</P>
+Reference&#32;&#35;18&#46;8894d817&#46;1797785452&#46;1e561444
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8894d817&#46;1797785452&#46;1e561444</P>
 </BODY>
 </HTML>
 
@@ -280,8 +280,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e2a150
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;pho&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;68711ed5
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697914&#46;68711ed5</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785452&#46;13a68df
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785452&#46;13a68df</P>
 </BODY>
 </HTML>
 
@@ -292,8 +292,8 @@ Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;68711ed5
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;por&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e2a372
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697914&#46;49e2a372</P>
+Reference&#32;&#35;18&#46;8a94d817&#46;1797785452&#46;212ceebe
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;8a94d817&#46;1797785452&#46;212ceebe</P>
 </BODY>
 </HTML>
 
@@ -304,8 +304,8 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e2a372
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;sac&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487f5e
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;cfdf3517&#46;1797697914&#46;14487f5e</P>
+Reference&#32;&#35;18&#46;9194d817&#46;1797785452&#46;2937948e
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9194d817&#46;1797785452&#46;2937948e</P>
 </BODY>
 </HTML>
 
@@ -316,8 +316,8 @@ Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487f5e
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;sa&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487fcc
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;cfdf3517&#46;1797697914&#46;14487fcc</P>
+Reference&#32;&#35;18&#46;9194d817&#46;1797785452&#46;29379513
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9194d817&#46;1797785452&#46;29379513</P>
 </BODY>
 </HTML>
 
@@ -328,8 +328,8 @@ Reference&#32;&#35;18&#46;cfdf3517&#46;1797697914&#46;14487fcc
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;tor&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;687120d8
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697914&#46;687120d8</P>
+Reference&#32;&#35;18&#46;9a94d817&#46;1797785452&#46;22832bbe
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9a94d817&#46;1797785452&#46;22832bbe</P>
 </BODY>
 </HTML>
 
@@ -340,8 +340,8 @@ Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;687120d8
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;uta&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e2a7a0
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c5df3517&#46;1797697914&#46;49e2a7a0</P>
+Reference&#32;&#35;18&#46;9194d817&#46;1797785452&#46;293795ff
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9194d817&#46;1797785452&#46;293795ff</P>
 </BODY>
 </HTML>
 
@@ -352,7 +352,7 @@ Reference&#32;&#35;18&#46;c5df3517&#46;1797697914&#46;49e2a7a0
 <H1>Access Denied</H1>
  
 You don't have permission to access "http&#58;&#47;&#47;cdn&#46;nba&#46;com&#47;static&#47;json&#47;staticData&#47;EliasGameStats&#47;00&#47;t&#95;players&#95;gamehigh&#95;was&#46;txt" on this server.<P>
-Reference&#32;&#35;18&#46;d0df3517&#46;1797697914&#46;687121cd
-<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;d0df3517&#46;1797697914&#46;687121cd</P>
+Reference&#32;&#35;18&#46;9094d817&#46;1797785452&#46;13a6ac2
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;9094d817&#46;1797785452&#46;13a6ac2</P>
 </BODY>
 </HTML>
